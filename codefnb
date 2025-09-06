@@ -1,0 +1,81 @@
+import java.util.Scanner;
+public class program{
+    public static void main(String[]args){
+        Scanner aa=new Scanner(System.in);
+		System.out.println("HI ,Pls enter your name");
+		String name=aa.nextLine();
+		System.out.println("hey"+" "+name);
+		System.out.println("MENU");
+		System.out.println("1.Dal fry-40");
+		System.out.println("2.panner butter masala-100");
+		System.out.println("3.CHICKEN CURRY-120");
+		System.out.println("4.FISH FRY-100");
+		System.out.println("5.TOMATO CURRY-30");
+		System.out.println("select from the menu");
+		int n=aa.nextInt();
+		switch(n){
+		    case 1:
+		        System.out.println("please enter the quantity");
+		        int q1=aa.nextInt();
+		        System.out.println("you selected dal fry pay"+" "+q1*40);
+		        int ns1=aa.nextInt();
+		        if(ns1==q1*40){
+		            System.out.println("order placed succesfully");
+		        }
+		        else
+		        System.out.println("invalid payment");
+		        break;
+		        case 2:
+		            System.out.println("please enter the quantity");
+		            int q2=aa.nextInt();
+		            System.out.println("you selected panner butter masala pay "+" "+q2*100);
+		            int ns2=aa.nextInt();
+		            if(ns2==q2*100){
+		            System.out.println("order placed succesfully");
+		            }
+		            else
+		            System.out.println("invalid payment");
+		            break;
+		            case 3:
+		                System.out.println("please enter the quantity");
+		                int q3=aa.nextInt();
+		                System.out.println("you selected CHICKEN CURRY pay"+" "+q3*120);
+		                int ns3=aa.nextInt();
+		                if(ns3==q3*120){
+		                System.out.println("order placed succesfully");
+		                }
+		                else
+		                System.out.println("invalid payment");
+		                break;
+		                case 4:
+		                    System.out.println("please enter the quantity");
+		                    int q4=aa.nextInt();
+		                    System.out.println("you selected FISH FRY pay "+" "+q4*100);
+		                    int ns4=aa.nextInt();
+		                    if(ns4==q4*100){
+		                    System.out.println("order placed succesfully");
+		                    }
+		                    else
+		                    System.out.println("invalid payment");
+		                    break;
+		                    case 5:
+		                        System.out.println("please enter the quantity");
+		                        int q5=aa.nextInt();
+		                        System.out.println("you selected TOMATO CURRY pay "+" "+q5*30);
+		                        int ns5=aa.nextInt();
+		                        if(ns5==q5*30){
+		                        System.out.println("order placed succesfully");
+		                        }
+		                        else
+		                        System.out.println("invalid payment");
+		                        break;
+		                        default:
+		                        System.out.println("invalid choice ");
+		                        break;
+		                        
+		                    
+		                
+		            
+		}
+    }
+}
